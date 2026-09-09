@@ -1,0 +1,9 @@
+{
+    "backup_dir": "backup",
+    "log_dir": "logs",
+    "min_battery": 50,
+    "hp_tools": {
+        "enabled": true,
+        "auto_detect": true
+    }
+}
